@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <body>
+ 
+  <div class="sidebar">
+    <h2>ComplianceTech</h2>
+    <p>Secure Development & Audit Automation</p>
+ 
+    <ul id="navList">
+      <li class="active" onclick="setActive(this)">Dashboard</li>
+      <li onclick="setActive(this)">Audits</li>
+      <li onclick="setActive(this)">Compliance</li>
+      <li onclick="setActive(this)">Risk Management</li>
+      <li onclick="setActive(this)">Reports</li>
+      <li onclick="setActive(this)">Projects</li>
+      <li onclick="setActive(this)">Settings</li>
+    </ul>
+  </div>
+ 
+  <div class="main">
+ 
+    <div class="topbar">
+      <h1>Audit & Compliance Dashboard</h1>
+      <p>Welcome to ComplianceTech Solutions — <span id="currentDate"></span></p>
+    </div>
+ 
+    <div class="cards">
+ 
+      <div class="card">
+        <h3>Total Audits</h3>
+        <p id="audits">—</p>
+      </div>
+ 
+      <div class="card">
+        <h3>Open Findings</h3>
+        <p id="findings">—</p>
+      </div>
+ 
+      <div class="card">
+        <h3>Compliance Rate</h3>
+        <p id="compliance">—</p>
+      </div>
+ 
+      <div class="card">
+        <h3>High Risks</h3>
+        <p id="risks">—</p>
+      </div>
+ 
+    </div>
+ 
+    <div class="table-section">
+      <h2>Recent Audit Activities</h2>
+ 
+      <table>
+        <thead>
+          <tr>
+            <th>Project</th>
+            <th>Department</th>
+            <th>Status</th>
+            <th>Risk Level</th>
+          </tr>
+        </thead>
+ 
+        <tbody id="auditTable"></tbody>
+ 
+      </table>
+    </div>
+ 
+    <div class="footer">
+      <p>© 2026 ComplianceTech Solutions | Built Intelligently. Delivered Purposefully.</p>
+    </div>
+ 
+  </div
+      <script src="script.js"></script>
+  </body>
+</html>
